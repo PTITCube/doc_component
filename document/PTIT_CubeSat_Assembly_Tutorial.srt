@@ -1,0 +1,144 @@
+1
+00:00:00,450 --> 00:00:07,554
+Chào mừng bạn đến với video hướng dẫn lắp ráp linh kiện và tích hợp hoàn chỉnh vệ tinh giáo dục PTIT CubeSat 1.2U.
+
+2
+00:00:07,904 --> 00:00:15,224
+Nội dung video được xây dựng trực tiếp từ tài liệu kỹ thuật, sơ đồ mạch KiCad và mô hình 3D STEP của hệ thống.
+
+3
+00:00:16,674 --> 00:00:25,890
+Vệ tinh PTIT CubeSat 1.2U có kích thước bao ngoài 124 nhân 124 nhân 150 milimét, gồm sáu mặt khung cơ khí mô-đun hóa.
+
+4
+00:00:26,240 --> 00:00:36,800
+Mặt trên cộng Z tích hợp chốt an toàn R-B-F, mặt phải cộng X lắp tấm pin mặt trời, mặt trước trừ Y mở cửa sổ thao tác USB và công tắc, còn mặt sau cộng Y lắp giá đỡ camera.
+
+5
+00:00:38,250 --> 00:00:45,930
+Trên bản vẽ phân rã, toàn bộ vệ tinh gồm mười chi tiết cơ khí kết cấu và cụm ba bo mạch điện tử chuẩn hóa 80 nhân 80 milimét.
+
+6
+00:00:46,280 --> 00:00:55,520
+Ba bo mạch được xếp chồng theo thứ tự từ dưới lên trên gồm: bo nguồn EPS tầng một, bo cảm biến Sensor tầng hai, và bo mở rộng Extra ở tầng ba.
+
+7
+00:00:56,970 --> 00:01:07,434
+Trước khi bắt đầu, hãy chuẩn bị mỏ hàn chỉnh nhiệt 320 đến 350 độ C, nhíp chống tĩnh điện, đồng hồ vạn năng, nguồn thử 5 vôn và bộ trụ đồng Spacer M3.
+
+8
+00:01:07,784 --> 00:01:19,904
+Đặc biệt lưu ý bốn nguyên tắc an toàn: xả tĩnh điện trước khi cầm vi mạch, không cấp nguồn khi đang hàn, chỉnh sẵn điện áp Mini360 về 3 phẩy 3 vôn trước khi hàn, và luôn vặn chặt anten LoRa trước khi phát sóng.
+
+9
+00:01:21,354 --> 00:01:26,370
+Bước vào phần lắp ráp bo nguồn và máy tính trung tâm EPS phiên bản 1.2.
+
+10
+00:01:26,720 --> 00:01:39,824
+Bo mạch sử dụng hai mặt đồng, tích hợp vi điều khiển ESP32, khe thẻ nhớ MicroSD ở mặt dưới, mạch sạc Li-ion TP4056, hai bộ chuyển đổi nguồn 5 vôn và 3 phẩy 3 vôn, cùng thanh Bus 32 chân.
+
+11
+00:01:41,274 --> 00:01:50,562
+Theo nguyên tắc hàn từ linh kiện thấp đến cao, ta hàn mặt dưới trước gồm bốn điện trở kéo 10 ký lô ôm, hai tụ lọc, khe thẻ nhớ MicroSD P1 và giắc SOLAR1.
+
+12
+00:01:50,912 --> 00:02:03,128
+Ở mặt trên, hàn cổng USB Type-C kèm hai điện trở 5 phẩy 1 ký lô ôm, diode Schottky SS14 đúng cực vạch trắng hướng sang trái, và cụm đóng cắt nguồn AO3401 cùng PC817.
+
+13
+00:02:04,578 --> 00:02:16,650
+Tiếp theo, lắp bốn module nguồn chính trên bo EPS. Quan trọng nhất: cấp nguồn 5 vôn ngoài cho module hạ áp Mini360 và xoay chiết áp để đầu ra đạt đúng 3 phẩy 30 vôn trước khi hàn lên mạch.
+
+14
+00:02:17,000 --> 00:02:29,360
+Sau đó hàn lần lượt mạch sạc TP4056 với cổng USB hướng lên trên, mạch tăng áp 5 vôn CKCS BS01, Mini360 theo chiều mũi tên, và module đo pin MAX17048.
+
+15
+00:02:30,810 --> 00:02:40,170
+Lắp hai công tắc trượt U4 POWER và U8 SOURCE ép sát mặt bo, cùng hai giắc JST 2 chân BAT1 và RDS1 hướng miệng ra mép ngoài.
+
+16
+00:02:40,520 --> 00:02:51,752
+Nên hàn đế cái 1 nhân 15 rồi cắm ESP32 sao cho cổng Micro-USB hướng lên cạnh trên. Cuối cùng hàn thanh Bus J4 hai nhân 16 chân dài đảm bảo vuông góc 90 độ.
+
+17
+00:02:53,202 --> 00:03:01,458
+Trước khi gắn bo cảm biến, hãy đo kiểm điện áp theo đúng sáu bước. Đo nguội trước để chắc chắn không chạm chập giữa đường nguồn và mass.
+
+18
+00:03:01,808 --> 00:03:14,048
+Khi nối tắt tạm giắc RDS1 và bật U4 sang ON, điện áp chân 15 VIN đạt khoảng 4 phẩy 5 đến 4 phẩy 7 vôn, chân 30 ba vôn ba đạt 3 phẩy 3 vôn, và chân 32 nguồn phụ đạt đúng 3 phẩy 3 vôn.
+
+19
+00:03:15,498 --> 00:03:19,458
+Chuyển sang tầng hai là bo cảm biến và truyền thông sensor1.
+
+20
+00:03:19,808 --> 00:03:33,704
+Bo mạch quy tụ ba cảm biến môi trường và tư thế giao tiếp I2C, module truyền thông vô tuyến LoRa AS32 kèm anten SMA, IC chuyển mạch 74HC4066N và hai cổng kết nối GPS, Camera.
+
+21
+00:03:35,154 --> 00:03:47,586
+Lắp ba module cảm biến I2C gồm cảm biến áp suất GY-BMP280 địa chỉ 0x76, cảm biến quán tính MPU6500 địa chỉ 0x68, và la bàn từ trường GY-271.
+
+22
+00:03:47,936 --> 00:03:58,160
+Căn khớp thứ tự chân VCC, GND, SCL, SDA với ký hiệu trên mạch và giữ module thật phẳng song song với mặt bo để đảm bảo độ chính xác hệ trục đo.
+
+23
+00:03:59,610 --> 00:04:15,498
+Hàn module LoRa U6 kèm ba chân giữ cơ khí gần đầu nối SMA để tăng độ cứng vững. Với IC 74HC4066N, lắp chấm đánh dấu chân một hướng lên trên để ghép kênh tín hiệu TX của GPS và Camera về chân D16.
+
+24
+00:04:15,848 --> 00:04:26,984
+Đặc biệt cẩn trọng: giắc J2 GPS cấp nguồn 5 vôn tại chân 4, trong khi giắc J3 Camera cấp nguồn 3 phẩy 3 vôn tại chân 1. Tuyệt đối không cắm nhầm dây giữa hai cổng này.
+
+25
+00:04:28,434 --> 00:04:35,754
+Ở tầng ba trên cùng là bo mở rộng extra board phiên bản 1.1 hoạt động như một bảng breadboard hàn sẵn cho tải nhiệm vụ người dùng.
+
+26
+00:04:36,104 --> 00:04:49,304
+Hàn thanh Bus J1 chân dài vuông góc trước, sau đó hàn thanh breakout J2 xuất sẵn nguồn 5 vôn, 3 phẩy 3 vôn và các đường I2C, SPI, UART, cùng lưới cắm hàng a đến h và hai thanh nguồn cộng trừ độc lập.
+
+27
+00:04:50,754 --> 00:05:06,762
+Cả ba bo mạch liên kết dọc qua thanh Bus 32 chân đồng trục. Lưu ý phân biệt rõ hai đường nguồn 3 phẩy 3 vôn: chân 30 lấy từ ESP32 nuôi thẻ nhớ và MAX17048, còn chân 32 lấy từ Mini360 cấp riêng cho cụm cảm biến và Camera.
+
+28
+00:05:07,112 --> 00:05:12,896
+Khi xếp chồng, cạnh chứa Bus 2 nhân 16 của cả ba bo phải nằm về cùng một phía bên phải.
+
+29
+00:05:14,346 --> 00:05:20,562
+Trước khi xếp chồng, hãy cắm sẵn thẻ nhớ MicroSD vào mặt dưới bo EPS và tắt công tắc nguồn U4.
+
+30
+00:05:20,912 --> 00:05:33,488
+Dùng tám trụ đồng Spacer M3 dài 16 phẩy 5 milimét cố định ba tầng bo EPS, Sensor và Extra thẳng hàng 32 chân Bus, sau đó hạ cả cụm mạch vào bốn gối đỡ trên mặt đáy với cổng USB hướng ra mặt trước.
+
+31
+00:05:34,938 --> 00:05:41,682
+Thực hiện lắp khung kết cấu theo ba bước: đầu tiên gắn khay pin Li-ion áp sát dưới mặt đáy và luồn dây lên giắc BAT1.
+
+32
+00:05:42,032 --> 00:05:52,856
+Tiếp theo lắp hai khung đứng mặt trước và mặt sau, rồi cài hai vách hông trái phải. Siết ốc M3 đối xứng chéo đều tay, không siết quá lực và tránh kẹp dây cáp vào mép khung.
+
+33
+00:05:54,306 --> 00:06:03,018
+Hoàn thiện các chi tiết ngoại vi: lắp giá giữ camera trên mặt sau và cắm cáp vào J3, lắp tấm pin mặt trời lên vách phải và cắm dây vào SOLAR1.
+
+34
+00:06:03,368 --> 00:06:13,472
+Kiểm tra lần cuối đầu anten SMA và các giắc cắm, đóng nắp trên bằng bốn ốc đỉnh, rồi cài chốt an toàn màu đỏ R-B-F vào khe nắp để giữ nguồn ngắt an toàn khi vận chuyển.
+
+35
+00:06:14,922 --> 00:06:32,178
+Cuối cùng, đối chiếu sản phẩm thực tế với bốn góc nhìn CAD chuẩn và hoàn tất sáu hạng mục kiểm tra nghiệm thu A-I-T: cơ khí khung, thẳng hàng Bus, đo điện áp nguồn, quét đủ bốn cảm biến I2C và thẻ nhớ, kiểm tra ghép kênh GPS, Camera, truyền LoRa và thử đóng ngắt bằng chốt R-B-F.
+
+36
+00:06:32,528 --> 00:06:37,496
+Chúc bạn lắp ráp và vận hành vệ tinh PTIT CubeSat 1.2U thành công!
+
