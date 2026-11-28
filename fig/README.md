@@ -6,8 +6,8 @@ Tất cả hình ảnh được render trực tiếp từ dữ liệu CAD 3D tro
 
 | Mã hình | Tên tệp | Nội dung chính | Nguồn dữ liệu | Bố cục tham khảo |
 |---|---|---|---|---|
-| Hình 1 | `fig_01_system_overview_axes.png` | Tổng quan vệ tinh PTIT CubeSat 1.2U & hệ trục tọa độ `+X/+Y/+Z` | `assembly-Assembly_1,2U.step`, `eps/sensor/extra.step` | `fig_0473` |
-| Hình 2 | `fig_02_system_exploded_view.png` | Bản vẽ phân rã toàn bộ 10 chi tiết cơ khí & 3 bo mạch | `assembly-Assembly_1,2U.step`, `eps/sensor/extra.step` | `fig_0443` |
+| Hình 1 | `fig_01_system_overview_axes.png` | Tổng quan vệ tinh PTIT CubeSat 1.2U (kèm Solar Cell `110×80 mm`) & hệ trục `+X/+Y/+Z` | `assembly-Assembly_1,2U_with_solar_110x80.step`, `eps/sensor/extra.step` | `fig_0473` |
+| Hình 2 | `fig_02_system_exploded_view.png` | Bản vẽ phân rã toàn bộ 10 chi tiết cơ khí (gồm Solar Cell `110×80 mm`) & 3 bo mạch | `assembly-Assembly_1,2U_with_solar_110x80.step`, `eps/sensor/extra.step` | `fig_0443` |
 | Hình 3 | `fig_03_eps_pcb_overview.png` | Tổng quan Bo `EPS_v1.2` (Top, Bottom, 3D & bảng linh kiện) | `EPS_v1.2.kicad_pcb`, `eps.step` | `fig_0184` |
 | Hình 4 | `fig_04_eps_smd_bottom_assembly.png` | Hàn SMD mặt dưới (MicroSD, R3–R6, C1–C2, SOLAR1) & mạch phụ trợ | `EPS_v1.2.kicad_pcb`, `eps.step` | `fig_0184` |
 | Hình 5 | `fig_05_eps_power_modules.png` | Lắp 4 module nguồn (TP4056, CKCS BS01, Mini360, MAX17048) | `EPS_v1.2.kicad_pcb`, `eps.step` | `fig_0184` |
@@ -20,5 +20,5 @@ Tất cả hình ảnh được render trực tiếp từ dữ liệu CAD 3D tro
 | Hình 12 | `fig_12_bus_interface_stacking.png` | Sơ đồ xếp chồng 3 bo mạch & Bảng giao diện điện Bus 32 chân | `all.step`, 3 file `.kicad_sch` | `fig_0519` |
 | Hình 13 | `fig_13_board_stack_assembly.png` | Xếp chồng 3 bo mạch bằng Spacer M3 & hạ vào Mặt Đáy `bottom` | `eps/sensor/extra.step`, `assembly-Assembly_1,2U.step` | `fig_0485` |
 | Hình 14 | `fig_14_chassis_frame_assembly.png` | Lắp ráp khung cơ khí 1.2U (Đáy + Pin → Trước/Sau → Vách Hông) | `assembly-Assembly_1,2U.step` | `fig_0488` |
-| Hình 15 | `fig_15_payload_solar_top_assembly.png` | Lắp Giá Camera, Tấm Solar, Nắp Trên & Chốt an toàn RBF | `assembly-Assembly_1,2U.step` | `fig_0488`, `fig_0491` |
-| Hình 16 | `fig_16_final_integration_views.png` | 4 góc nhìn hoàn thiện đa chiều & Danh mục kiểm tra AIT | `assembly-Assembly_1,2U.step`, `eps/sensor/extra.step` | Tổng hợp AIT |
+| Hình 15 | `fig_15_payload_solar_top_assembly.png` | Lắp Giá Camera, Tấm Solar Cell `110×80 mm` (+X), Nắp Trên & Chốt RBF | `assembly-Assembly_1,2U_with_solar_110x80.step` | `fig_0488`, `fig_0491` |
+| Hình 16 | `fig_16_final_integration_views.png` | 4 góc nhìn hoàn thiện đa chiều (có Solar Cell `110×80 mm`) & Danh mục kiểm tra AIT | `assembly-Assembly_1,2U_with_solar_110x80.step`, `eps/sensor/extra.step` | Tổng hợp AIT |

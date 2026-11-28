@@ -1,8 +1,8 @@
 # TÀI LIỆU HƯỚNG DẪN LẮP RÁP LINH KIỆN VÀ TÍCH HỢP VỆ TINH PTIT CUBESAT 1.2U
 
-**Phiên bản tài liệu:** 1.0  
-**Hệ thống áp dụng:** PTIT CubeSat 1.2U (Bo nguồn & OBC `EPS_v1.2`, Bo cảm biến & truyền thông `sensor1`, Bo mở rộng `extra_board_v1.1`, Khung cơ khí 1.2U)  
-**Nguồn thiết kế kỹ thuật:** Thư mục `file/` (`assembly-Assembly_1,2U.step`, `eps.step`, `sensor.step`, `extra.step`, `all.step`, `all-Assembly.step`) và thư mục `pcb/` (`EPS_v1.2`, `sensor1`, `extra_board_v1.1`)  
+**Phiên bản tài liệu:** 1.1 (Đã cập nhật CAD tấm Solar Cell `110 × 80 mm` trên mặt `+X`)  
+**Hệ thống áp dụng:** PTIT CubeSat 1.2U (Bo nguồn & OBC `EPS_v1.2`, Bo cảm biến & truyền thông `sensor1`, Bo mở rộng `extra_board_v1.1`, Khung cơ khí 1.2U + Tấm Solar Cell `110 × 80 mm`)  
+**Nguồn thiết kế kỹ thuật:** Thư mục `file/` (`assembly-Assembly_1,2U.step`, `solar_cell_110x80.step`, `assembly-Assembly_1,2U_with_solar_110x80.step`, `eps.step`, `sensor.step`, `extra.step`, `all.step`, `all-Assembly.step`) và thư mục `pcb/` (`EPS_v1.2`, `sensor1`, `extra_board_v1.1`)  
 **Kho hình ảnh minh họa:** Toàn bộ 16 hình ảnh trong tài liệu được tổng hợp tại thư mục `../fig/` (`fig_01_*.png` đến `fig_16_*.png`).
 
 ---
@@ -34,13 +34,13 @@ Hệ thống vệ tinh giáo dục và thử nghiệm **PTIT CubeSat 1.2U** đư
 | **Mặt đáy (Bottom)** | `-Z` | `bottom` (`124×124×13.3 mm`) + `battery` (`80.5×79.5×11.0 mm`) | 4 gối đỡ cụm 3 bo mạch (`±35.5 mm`) và khay chứa khối pin Li-ion bên dưới |
 | **Mặt trước (Front)** | `-Y` | `front` (`124×20.3×150.0 mm`) | Cửa sổ mở bảo trì: tiếp cận cổng USB Type-C, nút gạt `POWER` / `SOURCE` trên bo EPS |
 | **Mặt sau (Rear)** | `+Y` | `rear_nothing` (`124×20.3×150.0 mm`) + `hold camera` (`16×10×72.5 mm`) | Cửa sổ quang học và giá đỡ cố định module Camera (`hold camera`) |
-| **Mặt phải (Right)** | `+X` | `right_fix002` (`2.0×110×124 mm`) + `solar_panels` (`1.5×89×92 mm`) | Lắp tấm pin năng lượng mặt trời (`solar_panels`) nối dây vào giắc `SOLAR1` |
+| **Mặt phải (Right)** | `+X` | `right_fix002` (`2.0×110×124 mm`) + `solar_cell_110x80` (`110×80 mm`) | Lắp tấm Solar Cell (`110 × 80 mm`) nối dây vào giắc `SOLAR1` |
 | **Mặt trái (Left)** | `-X` | `left` (`2.3×110×124 mm`) | Vách hông gia cường kết cấu bên trái |
 
 ### 1.2. Bản vẽ Phân rã Toàn bộ Hệ thống (Exploded Assembly View)
 
 ![Hình 2: Bản vẽ phân rã toàn bộ hệ thống PTIT CubeSat 1.2U](../fig/fig_02_system_exploded_view.png)
-*Hình 2: Bản vẽ phân rã 3D toàn bộ 10 chi tiết cơ khí và cụm 3 tầng bo mạch (`EPS_v1.2` → `sensor1` → `extra_board_v1.1`).*
+*Hình 2: Bản vẽ phân rã 3D toàn bộ 10 chi tiết cơ khí (gồm tấm Solar Cell `110×80 mm`) và cụm 3 tầng bo mạch (`EPS_v1.2` → `sensor1` → `extra_board_v1.1`).*
 
 ### 1.3. Danh mục Phân hệ & Thứ tự Xếp chồng
 
@@ -292,7 +292,7 @@ Bo mạch `extra_board_v1.1` đóng vai trò là **tầng mở rộng nhiệm v�
 
 ## 6. Xếp chồng Cụm Bo mạch & Lắp ráp Kết cấu Cơ khí CubeSat 1.2U
 
-### 6.1. Danh mục Chi tiết Cơ khí (`assembly-Assembly_1,2U.step`)
+### 6.1. Danh mục Chi tiết Cơ khí (`assembly-Assembly_1,2U_with_solar_110x80.step` & `solar_cell_110x80.step`)
 
 | STT | Tên chi tiết trong file STEP | Kích thước bao (`X × Y × Z`, mm) | Vị trí lắp đặt | SL |
 |---:|---|---|---|---:|
@@ -301,9 +301,9 @@ Bo mạch `extra_board_v1.1` đóng vai trò là **tầng mở rộng nhiệm v�
 | 3 | `front` | `124.0 × 20.3 × 150.0` | Khung đứng mặt trước `-Y` (có cửa sổ thao tác USB/công tắc) | 1 |
 | 4 | `rear_nothing` | `124.0 × 20.3 × 150.0` | Khung đứng mặt sau `+Y` (có cửa sổ Camera) | 1 |
 | 5 | `left` | `2.3 × 110.0 × 124.0` | Vách hông mặt trái `-X` | 1 |
-| 6 | `right_fix002` (`right_fix004`) | `2.0 × 110.0 × 124.0` | Vách hông mặt phải `+X` (đỡ tấm Pin Mặt trời) | 1 |
+| 6 | `right_fix002` (`right_fix004`) | `2.0 × 110.0 × 124.0` | Vách hông mặt phải `+X` (đỡ cụm Pin Mặt trời) | 1 |
 | 7 | `hold camera` | `16.0 × 10.0 × 72.5` | Giá kẹp cố định module Camera tại mặt sau `+Y` | 1 |
-| 8 | `solar_panels` | `1.5 × 89.0 × 92.0` | Tấm Pin Năng lượng Mặt trời gắn trên vách phải `+X` | 1 |
+| 8 | `solar_cell_110x80` | `2.5 × 80.0 × 110.0` | Tấm pin quang điện Solar Cell (`110×80 mm`, 18 cell nối tiếp) gắn trên vách phải `+X` | 1 |
 | 9 | `top` | `124.0 × 124.0 × 16.2` | Nắp trên `+Z` (có khe cài chốt an toàn RBF) | 1 |
 | 10 | `Body` | `10.3 × 24.2 × 4.0` | Chốt an toàn trước khi bay **RBF (Remove-Before-Flight Pin)** | 1 |
 
@@ -345,7 +345,10 @@ Bo mạch `extra_board_v1.1` đóng vai trò là **tầng mở rộng nhiệm v�
 *Hình 15: Quy trình 3 bước hoàn thiện ngoại vi (`hold camera`, `solar_panels`, `top`) kèm hình phóng to khe cài chốt an toàn `RBF (Body)`.*
 
 1. **Bước 1 — Lắp giá giữ Camera (`hold camera`):** Cố định thanh `hold camera` vào mặt sau (`rear_nothing`), căn ống kính Camera đồng tâm với cửa sổ quang học và cắm cáp 4 chân vào cổng **`J3 (CAM)`** trên bo `sensor1` (và gắn module GPS + cáp vào cổng **`J2 (GPS)`** nếu sử dụng).
-2. **Bước 2 — Lắp tấm Pin Mặt trời (`solar_panels`):** Luồn dây nguồn tấm pin qua lỗ trên vách phải `right_fix002` vào trong để cắm vào giắc **`SOLAR1`** (mặt dưới bo `EPS_v1.2`), sau đó bắt 4 ốc cố định 4 tai góc của `solar_panels` lên vách `+X`.
+2. **Bước 2 — Lắp tấm Solar Cell `110 × 80 mm` trên mặt `+X`:**
+   - Hàn 2 dây dẫn Đỏ (`+`) và Đen (`-`) vào 2 pad mặt sau của tấm **Solar Cell `110 × 80 mm`** (đặt theo chiều đứng cao `110 mm` dọc trục `Z`, rộng `80 mm` dọc trục `Y`, đảm bảo khoảng hở an toàn `9 mm` với 2 ray đứng hai bên và `7 mm` với nắp trên/đáy).
+   - Luồn dây qua lỗ tròn trên vách phải `right_fix002` vào trong khoang, cắm đúng cực vào giắc **`SOLAR1`** ở mặt dưới bo `EPS_v1.2` (`Pin 1: SOLAR-`, `Pin 2: SOLAR+`).
+   - Cố định tấm Solar Cell `110 × 80 mm` đồng tâm lên mặt ngoài vách phải `+X`.
 3. **Bước 3 — Đóng nắp trên (`top`) & cài chốt an toàn RBF (`Body`):**
    - Kiểm tra lần cuối bên trong khoang: anten LoRa đã vặn chặt SMA, công tắc tách `RDS` đã nối vào giắc `RDS1`, mọi đầu giắc JST đã khóa ngàm, thẻ MicroSD đã gắn trong khe `P1`.
    - Hạ nắp trên `top` khớp vào 4 thanh ray đứng, siết đều 4 ốc đỉnh M3.
