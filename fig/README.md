@@ -1,24 +1,24 @@
-# Danh mục Hình minh họa — Tài liệu Lắp ráp PTIT CubeSat 1.2U
+# Danh mục Hình minh họa — Tài liệu Lắp ráp PTIT CubeSat 1.2U (`v2.0`)
 
-Thư mục này tổng hợp toàn bộ **16 hình ảnh minh họa** được sử dụng trong tài liệu lắp ráp đặt tại `../document/PTIT_CubeSat_Component_Assembly_Manual.md` (và bản PDF `../document/PTIT_CubeSat_Component_Assembly_Manual.pdf`).
+Thư mục này tổng hợp toàn bộ **16 hình ảnh minh họa** (phiên bản lắp cắm không hàn qua hệ thống **Jump cái** trên các tầng PCB dưới) được sử dụng trong:
+- Tài liệu lắp ráp: `../document/PTIT_CubeSat_Component_Assembly_Manual.md` / `.docx` / `.html`
+- Định hướng làm video & Kịch bản theo Lab: `../document/PTIT_CubeSat_Video_Direction_and_Lab_Script.md` / `.docx`
 
-Tất cả hình ảnh được render trực tiếp từ dữ liệu CAD 3D trong thư mục `../file/` (`.step`) và dữ liệu mạch in trong thư mục `../pcb/` (`.kicad_pcb`, `.kicad_sch`), trình bày theo bố cục chuẩn sư phạm tham khảo từ `../HEPTA-SAT_figures_polished/`.
-
-| Mã hình | Tên tệp | Nội dung chính | Nguồn dữ liệu | Bố cục tham khảo |
+| Mã hình | Tên tệp | Bài Lab tương ứng | Nội dung chính | Nguồn dữ liệu |
 |---|---|---|---|---|
-| Hình 1 | `fig_01_system_overview_axes.png` | Tổng quan vệ tinh PTIT CubeSat 1.2U (kèm Solar Cell `110×80 mm`) & hệ trục `+X/+Y/+Z` | `assembly-Assembly_1,2U_with_solar_110x80.step`, `eps/sensor/extra.step` | `fig_0473` |
-| Hình 2 | `fig_02_system_exploded_view.png` | Bản vẽ phân rã toàn bộ 10 chi tiết cơ khí (gồm Solar Cell `110×80 mm`) & 3 bo mạch | `assembly-Assembly_1,2U_with_solar_110x80.step`, `eps/sensor/extra.step` | `fig_0443` |
-| Hình 3 | `fig_03_eps_pcb_overview.png` | Tổng quan Bo `EPS_v1.2` (Top, Bottom, 3D & bảng linh kiện) | `EPS_v1.2.kicad_pcb`, `eps.step` | `fig_0184` |
-| Hình 4 | `fig_04_eps_smd_bottom_assembly.png` | Hàn SMD mặt dưới (MicroSD, R3–R6, C1–C2, SOLAR1) & mạch phụ trợ | `EPS_v1.2.kicad_pcb`, `eps.step` | `fig_0184` |
-| Hình 5 | `fig_05_eps_power_modules.png` | Lắp 4 module nguồn (TP4056, CKCS BS01, Mini360, MAX17048) | `EPS_v1.2.kicad_pcb`, `eps.step` | `fig_0184` |
-| Hình 6 | `fig_06_eps_mcu_switches_connectors.png` | Lắp ESP32, công tắc trượt U4/U8, giắc BAT1/RDS1 & Bus J4 | `EPS_v1.2.kicad_pcb`, `eps.step` | `fig_0336` |
-| Hình 7 | `fig_07_eps_power_check_diagram.png` | Sơ đồ khối nguồn & quy trình đo kiểm điện áp trên Bus J4 | `EPS_v1.2.kicad_sch`, `EPS_v1.2.kicad_pcb` | `fig_0169`, `fig_0229` |
-| Hình 8 | `fig_08_sensor_pcb_overview.png` | Tổng quan Bo `sensor1` (Top, Bottom, 3D & bảng linh kiện) | `sensor1.kicad_pcb`, `sensor.step` | `fig_0336` |
-| Hình 9 | `fig_09_sensor_i2c_modules.png` | Lắp cụm cảm biến I2C (GY-BMP280, MPU6500, GY-271) | `sensor1.kicad_pcb`, `sensor.step` | `fig_0336` |
-| Hình 10 | `fig_10_sensor_lora_mux_connectors.png` | Lắp LoRa AS32/E32, IC 74HC4066N & giắc GPS/CAM (J2, J3) | `sensor1.kicad_pcb`, `sensor1.kicad_sch`, `sensor.step` | `fig_0306`, `fig_0336` |
-| Hình 11 | `fig_11_extra_board_assembly.png` | Lắp Bo mở rộng `extra_board_v1.1` & bản đồ Header breadboard | `extra_board_v1.1.kicad_pcb`, `extra.step` | `fig_0336` |
-| Hình 12 | `fig_12_bus_interface_stacking.png` | Sơ đồ xếp chồng 3 bo mạch & Bảng giao diện điện Bus 32 chân | `all.step`, 3 file `.kicad_sch` | `fig_0519` |
-| Hình 13 | `fig_13_board_stack_assembly.png` | Xếp chồng 3 bo mạch bằng Spacer M3 & hạ vào Mặt Đáy `bottom` | `eps/sensor/extra.step`, `assembly-Assembly_1,2U.step` | `fig_0485` |
-| Hình 14 | `fig_14_chassis_frame_assembly.png` | Lắp ráp khung cơ khí 1.2U (Đáy + Pin → Trước/Sau → Vách Hông) | `assembly-Assembly_1,2U.step` | `fig_0488` |
-| Hình 15 | `fig_15_payload_solar_top_assembly.png` | Lắp Giá Camera, Tấm Solar Cell `110×80 mm` (+X), Nắp Trên & Chốt RBF | `assembly-Assembly_1,2U_with_solar_110x80.step` | `fig_0488`, `fig_0491` |
-| Hình 16 | `fig_16_final_integration_views.png` | 4 góc nhìn hoàn thiện đa chiều (có Solar Cell `110×80 mm`) & Danh mục kiểm tra AIT | `assembly-Assembly_1,2U_with_solar_110x80.step`, `eps/sensor/extra.step` | Tổng hợp AIT |
+| Hình 1 | `fig_01_system_overview_axes.png` | Giới thiệu / Lab 1 & 6 | Tổng quan PTIT CubeSat 1.2U (kèm Solar Cell `110×80 mm`) & hệ trục `+X/+Y/+Z` | `assembly-Assembly_1,2U_with_solar_110x80.step`, `eps/sensor/extra.step` |
+| Hình 2 | `fig_02_system_exploded_view.png` | Giới thiệu / Lab 6 | Bản vẽ phân rã 10 chi tiết cơ khí (gồm Solar Cell `110×80 mm`) & 3 tầng bo mạch | `assembly-Assembly_1,2U_with_solar_110x80.step`, `eps/sensor/extra.step` |
+| Hình 3 | `fig_03_eps_pcb_overview.png` | Lab 1 & Lab 2 | Tổng quan Bo `EPS_v1.2` (lắp cắm qua Jump cái, linh kiện SMD đã hàn sẵn) | `EPS_v1.2.kicad_pcb`, `eps.step` |
+| Hình 4 | `fig_04_lower_pcb_female_headers.png` | Chuẩn bị Kit / Lab 1–4 | Sơ đồ bố trí toàn bộ **Jump cái (Female Headers)** & Đế IC trên 2 tầng PCB dưới (`EPS_v1.2` & `sensor1`) | `EPS_v1.2.kicad_pcb`, `sensor1.kicad_pcb`, `eps/extra.step` |
+| Hình 5 | `fig_05_eps_power_modules.png` | Lab 2 (EPS) | Cắm 4 module nguồn (`TP4056`, `CKCS BS01`, `Mini360`, `MAX17048`) lên Jump cái bo EPS | `EPS_v1.2.kicad_pcb`, `eps.step` |
+| Hình 6 | `fig_06_eps_mcu_switches_connectors.png` | Lab 1 & Lab 2 | Cắm `ESP32`, thẻ `MicroSD`, dây `BAT1/RDS1/SOLAR1` & thao tác công tắc `U4/U8`, Bus `J4` | `EPS_v1.2.kicad_pcb`, `eps.step` |
+| Hình 7 | `fig_07_eps_power_check_diagram.png` | Lab 2 (Test EPS) | Sơ đồ khối nguồn & quy trình đo kiểm điện áp 6 bước trên Jump cái Bus `J4` | `EPS_v1.2.kicad_sch`, `EPS_v1.2.kicad_pcb` |
+| Hình 8 | `fig_08_sensor_pcb_overview.png` | Lab 3 & Lab 4 | Tổng quan Bo `sensor1` (các dãy Jump cái, đế DIP-14, cổng `J2/J3` hàn sẵn) | `sensor1.kicad_pcb`, `sensor.step` |
+| Hình 9 | `fig_09_sensor_i2c_modules.png` | Lab 3 (Sensors) | Cắm cụm cảm biến I2C (`GY-BMP280`, `MPU6500`, `GY-271`) lên Jump cái `1×6`, `1×10`, `1×5` | `sensor1.kicad_pcb`, `sensor.step` |
+| Hình 10 | `fig_10_sensor_lora_mux_connectors.png` | Lab 4 (Comm & Payload) | Cắm LoRa `AS32/E32` lên Jump cái, cắm `74HC4066N` vào đế `DIP-14` & cắm cáp `GPS/CAM` | `sensor1.kicad_pcb`, `sensor1.kicad_sch`, `sensor.step` |
+| Hình 11 | `fig_11_extra_board_assembly.png` | Lab 5 (Mission) | Sử dụng Bo mở rộng `extra_board_v1.1` (hàn sẵn toàn bộ Jump cái breadboard `a–h`) | `extra_board_v1.1.kicad_pcb`, `extra.step` |
+| Hình 12 | `fig_12_bus_interface_stacking.png` | Lab 3 & Lab 5 | Sơ đồ xếp chồng 3 tầng bo & Bảng giao diện điện Bus 32 chân (`2×16`) | `all.step`, 3 file `.kicad_sch` |
+| Hình 13 | `fig_13_board_stack_assembly.png` | Lab 3, 5 & 6 | Xếp chồng 3 bo bằng 8 trụ Spacer M3 & hạ vào Mặt Đáy `bottom` | `eps/sensor/extra.step`, `assembly-Assembly_1,2U_with_solar_110x80.step` |
+| Hình 14 | `fig_14_chassis_frame_assembly.png` | Lab 6 (Structure) | Lắp ráp khung cơ khí 1.2U (`bottom`/`battery` → `front`/`rear` → `left`/`right`) | `assembly-Assembly_1,2U_with_solar_110x80.step` |
+| Hình 15 | `fig_15_payload_solar_top_assembly.png` | Lab 6 (Structure) | Lắp Giá Camera, Tấm Solar Cell `110×80 mm` (`+X`), Nắp Trên & Chốt an toàn RBF | `assembly-Assembly_1,2U_with_solar_110x80.step` |
+| Hình 16 | `fig_16_final_integration_views.png` | Lab 6 (AIT) | 4 góc nhìn hoàn thiện đa chiều & Danh mục kiểm tra nghiệm thu AIT | `assembly-Assembly_1,2U_with_solar_110x80.step`, `eps/sensor/extra.step` |
