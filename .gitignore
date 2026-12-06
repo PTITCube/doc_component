@@ -1,0 +1,12 @@
+# Large uncompressed STEP files (>100 MB GitHub limit; tracked via *.step.zip alongside all.step.zip / all-Assembly.step.zip)
+cad/01_structure/assemblies/PTITCube_1.2U_Full_Assembly.step
+cad/02_pcb_3d/eps.step
+cad/02_pcb_3d/extra.step
+
+# Remotion video build artifacts & dependencies
+assembly_video/node_modules/
+assembly_video/out/
+assembly_video/.remotion/
+
+# Legacy un-tracked raw component photo dump (Nov 26)
+Components/
