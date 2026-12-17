@@ -1,20 +1,25 @@
 {
   "name": "ptitcube-assembly-video",
-  "version": "1.0.0",
-  "description": "PTIT CubeSat 1.2U Step-by-Step Assembly Video (Remotion)",
+  "version": "2.0.0",
+  "description": "PTIT CubeSat 1.2U Assembly Instructional Video Suite (Remotion)",
   "scripts": {
     "studio": "remotion studio",
-    "render": "remotion render src/index.ts AssemblyGuide out/PTIT_CubeSat_Assembly_Guide.mp4"
+    "render:full": "remotion render src/index.ts FullAssembly out/00_PTIT_CubeSat_Full_Assembly.mp4",
+    "render:lab1": "remotion render src/index.ts Lab1Assembly out/01_Lab1_EPS_OBC.mp4",
+    "render:lab2": "remotion render src/index.ts Lab2Assembly out/02_Lab2_Power_EPS.mp4",
+    "render:lab3": "remotion render src/index.ts Lab3Assembly out/03_Lab3_MicroSD_Storage.mp4",
+    "render:lab4": "remotion render src/index.ts Lab4Assembly out/04_Lab4_Sensors_Mux_Payloads.mp4",
+    "render:lab5": "remotion render src/index.ts Lab5Assembly out/05_Lab5_LoRa_Com.mp4",
+    "render:lab6": "remotion render src/index.ts Lab6Assembly out/06_Lab6_Structure_12U.mp4"
   },
   "dependencies": {
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "remotion": "^4.0.234",
-    "@remotion/cli": "^4.0.234"
+    "remotion": "^4.0.234"
   },
   "devDependencies": {
-    "@types/react": "^18.3.12",
-    "@types/react-dom": "^18.3.1",
+    "@remotion/cli": "^4.0.234",
+    "@types/react": "^18.3.1",
     "typescript": "^5.6.3"
   }
 }
